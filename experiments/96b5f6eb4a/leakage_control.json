@@ -1,0 +1,50 @@
+[
+  {
+    "train": "phiusiil",
+    "test": "urlphish",
+    "test_rows_before_removal": 114283,
+    "overlapping_urls_removed": 5345,
+    "test_rows_after": 8000,
+    "verified_disjoint": true
+  },
+  {
+    "train": "phiusiil",
+    "test": "phishofe",
+    "test_rows_before_removal": 100112,
+    "overlapping_urls_removed": 10060,
+    "test_rows_after": 8000,
+    "verified_disjoint": true
+  },
+  {
+    "train": "urlphish",
+    "test": "phiusiil",
+    "test_rows_before_removal": 231747,
+    "overlapping_urls_removed": 5345,
+    "test_rows_after": 8000,
+    "verified_disjoint": true
+  },
+  {
+    "train": "urlphish",
+    "test": "phishofe",
+    "test_rows_before_removal": 100112,
+    "overlapping_urls_removed": 4549,
+    "test_rows_after": 8000,
+    "verified_disjoint": true
+  },
+  {
+    "train": "phishofe",
+    "test": "phiusiil",
+    "test_rows_before_removal": 231747,
+    "overlapping_urls_removed": 10060,
+    "test_rows_after": 8000,
+    "verified_disjoint": true
+  },
+  {
+    "train": "phishofe",
+    "test": "urlphish",
+    "test_rows_before_removal": 114283,
+    "overlapping_urls_removed": 4549,
+    "test_rows_after": 8000,
+    "verified_disjoint": true
+  }
+]

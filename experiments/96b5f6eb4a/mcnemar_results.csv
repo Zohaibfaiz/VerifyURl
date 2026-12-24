@@ -1,0 +1,7 @@
+model,model_name,train,test,b_a_only_correct,c_b_only_correct,statistic,p_value,better
+rf,Random Forest,phiusiil,chi-square (continuity corrected),185,3534,3014.010217800484,0.0,de-biased
+rf,Random Forest,phiusiil,chi-square (continuity corrected),342,2,334.07267441860466,1.246722062440188e-74,baseline
+rf,Random Forest,urlphish,chi-square (continuity corrected),106,132,2.6260504201680672,0.1051229162993525,de-biased
+rf,Random Forest,urlphish,chi-square (continuity corrected),155,83,21.180672268907564,4.179582466999557e-06,baseline
+rf,Random Forest,phishofe,chi-square (continuity corrected),79,10,51.95505617977528,5.678564012479579e-13,baseline
+rf,Random Forest,phishofe,chi-square (continuity corrected),196,1283,797.4279918864097,1.9555237974340124e-175,de-biased

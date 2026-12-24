@@ -1,0 +1,31 @@
+model,model_name,train,test,b_a_only_correct,c_b_only_correct,statistic,p_value,better
+rf,Random Forest,phiusiil,chi-square (continuity corrected),938,26922,24232.45832735104,0.0,de-biased
+rf,Random Forest,phiusiil,chi-square (continuity corrected),2197,16,2147.492092182558,0.0,baseline
+lgbm,LightGBM,phiusiil,chi-square (continuity corrected),928,27052,24389.24692637598,0.0,de-biased
+lgbm,LightGBM,phiusiil,chi-square (continuity corrected),1661,68,1465.8554077501446,0.0,baseline
+xgb,XGBoost,phiusiil,chi-square (continuity corrected),838,27123,24707.580415578843,0.0,de-biased
+xgb,XGBoost,phiusiil,chi-square (continuity corrected),1541,22,1474.2955854126678,0.0,baseline
+logreg,Logistic Regression,phiusiil,chi-square (continuity corrected),934,26117,23442.132416546523,0.0,de-biased
+logreg,Logistic Regression,phiusiil,chi-square (continuity corrected),1373,18,1317.9841840402587,1.396454816957025e-288,baseline
+mlp,MLP (64→32),phiusiil,chi-square (continuity corrected),555,28076,26452.111347839753,0.0,de-biased
+mlp,MLP (64→32),phiusiil,chi-square (continuity corrected),509,13,469.3965517241379,4.335943883991994e-104,baseline
+rf,Random Forest,urlphish,chi-square (continuity corrected),918,1077,12.51328320802005,0.0004040689094482775,de-biased
+rf,Random Forest,urlphish,chi-square (continuity corrected),976,629,74.58940809968847,5.795330220618117e-18,baseline
+lgbm,LightGBM,urlphish,chi-square (continuity corrected),1102,1309,17.60099543757777,2.7244570011573555e-05,de-biased
+lgbm,LightGBM,urlphish,chi-square (continuity corrected),938,517,121.23711340206185,3.390833204820105e-28,baseline
+xgb,XGBoost,urlphish,chi-square (continuity corrected),1062,1193,7.494456762749445,0.006188919774943621,de-biased
+xgb,XGBoost,urlphish,chi-square (continuity corrected),831,511,75.82786885245902,3.0950191016178017e-18,baseline
+logreg,Logistic Regression,urlphish,chi-square (continuity corrected),734,969,32.152671755725194,1.425205682587241e-08,de-biased
+logreg,Logistic Regression,urlphish,chi-square (continuity corrected),456,491,1.2206969376979937,0.2692239210765149,de-biased
+mlp,MLP (64→32),urlphish,chi-square (continuity corrected),1250,1133,5.646663869072597,0.017488613112872725,baseline
+mlp,MLP (64→32),urlphish,chi-square (continuity corrected),1521,490,527.5484833416211,9.644770102298048e-117,baseline
+rf,Random Forest,phishofe,chi-square (continuity corrected),7631,11,7596.069222716566,0.0,baseline
+rf,Random Forest,phishofe,chi-square (continuity corrected),1220,25236,21799.222293619594,0.0,de-biased
+lgbm,LightGBM,phishofe,chi-square (continuity corrected),5689,35,5582.880677847659,0.0,baseline
+lgbm,LightGBM,phishofe,chi-square (continuity corrected),823,19909,17568.841645765002,0.0,de-biased
+xgb,XGBoost,phishofe,chi-square (continuity corrected),4946,37,4834.128838049368,0.0,baseline
+xgb,XGBoost,phishofe,chi-square (continuity corrected),712,17527,15500.334228850266,0.0,de-biased
+logreg,Logistic Regression,phishofe,chi-square (continuity corrected),9497,10,9465.046386872831,0.0,baseline
+logreg,Logistic Regression,phishofe,chi-square (continuity corrected),1097,27140,24017.628076637036,0.0,de-biased
+mlp,MLP (64→32),phishofe,chi-square (continuity corrected),9226,46,9086.932808455565,0.0,baseline
+mlp,MLP (64→32),phishofe,chi-square (continuity corrected),1104,28248,25100.246967838648,0.0,de-biased

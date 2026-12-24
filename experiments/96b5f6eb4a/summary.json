@@ -1,0 +1,153 @@
+{
+  "run_id": "96b5f6eb4a",
+  "finished_at": "2026-12-23T07:02:32.619229+00:00",
+  "duration_seconds": 285.6,
+  "config": {
+    "datasets": [
+      "phiusiil",
+      "urlphish",
+      "phishofe"
+    ],
+    "models": [
+      "rf"
+    ],
+    "sample_size": 8000,
+    "test_cap": 8000,
+    "n_bootstrap": 10,
+    "attack_ks": [
+      3,
+      4,
+      5
+    ],
+    "attack_cap": 20000,
+    "include_weighting": false,
+    "fss_mode": "leave_target_out",
+    "run_shap": false,
+    "seed": 42,
+    "fss": {},
+    "debias": {},
+    "clean": {},
+    "model_params": {},
+    "use_cached_downloads": true
+  },
+  "datasets": {
+    "phiusiil": "PhiUSIIL",
+    "urlphish": "URL-Phish",
+    "phishofe": "PhishOFE"
+  },
+  "n_features": 38,
+  "fss": {
+    "n_features": 38,
+    "n_stable": 17,
+    "n_shortcut": 21,
+    "flag_counts": {
+      "shared_collection_artifact": 12,
+      "format_artifact_candidate": 4,
+      "domain_sensitive": 2,
+      "strength_shift": 16,
+      "low_fss": 12,
+      "direction_reversal": 1,
+      "no_signal": 6
+    },
+    "stable_features": [
+      "URLLength",
+      "URLEntropy",
+      "NoOfOtherSpecialCharsInURL",
+      "NoOfSubDomain",
+      "DegitRatioInURL",
+      "NoOfDegitsInURL",
+      "LetterRatioInURL",
+      "NoOfLettersInURL",
+      "NoOfDotsInURL",
+      "HostnameLength",
+      "NoOfHyphensInURL",
+      "HyphensInHost",
+      "HostEntropy",
+      "DigitsInHost",
+      "LongestTokenLength",
+      "DomainLength",
+      "SuspiciousKeywordCount"
+    ],
+    "shortcut_features": [
+      "HasWWW",
+      "PathLength",
+      "NoOfSlashesInURL",
+      "AvgPathSegmentLength",
+      "PathDepth",
+      "NoOfQMarkInURL",
+      "QueryLength",
+      "NoOfParams",
+      "NoOfEqualsInURL",
+      "NoOfUnderscoresInURL",
+      "TLDLength",
+      "NoOfAmpersandInURL",
+      "SpacialCharRatioInURL",
+      "IsCommonTLD",
+      "IsHTTPS",
+      "NoOfObfuscatedChar",
+      "ObfuscationRatio",
+      "IsDomainIP",
+      "HasPortInURL",
+      "HasPunycode",
+      "HasAtSymbol"
+    ]
+  },
+  "warnings": [
+    "Features constant in every dataset were excluded from modelling: ['HasExplicitScheme']",
+    "No reliable timestamps in any dataset: temporal stability and temporal evaluation are reported as unavailable (never simulated)."
+  ],
+  "temporal_available": false,
+  "headline": {
+    "in_distribution_accuracy_baseline": 0.9911666666666666,
+    "cross_dataset_accuracy_baseline": 0.7432083333333334,
+    "accuracy_drop": 0.24795833333333328,
+    "cross_dataset_accuracy_debiased": 0.8261458333333334,
+    "cross_dataset_f1_baseline": 0.6687019978450114,
+    "cross_dataset_f1_debiased": 0.7069050663552089,
+    "cross_dataset_auc_baseline": 0.9192985649795123,
+    "cross_dataset_auc_debiased": 0.9186105362970852
+  },
+  "attack_headline": {
+    "fixed": {
+      "3": {
+        "baseline_evasion": 0.4001917772511287,
+        "debiased_evasion": 0.5382844156746632,
+        "evasion_drop": -0.13809263842353453,
+        "model": "rf"
+      },
+      "4": {
+        "baseline_evasion": 0.40131885882768964,
+        "debiased_evasion": 0.5818066836169374,
+        "evasion_drop": -0.18048782478924785,
+        "model": "rf"
+      },
+      "5": {
+        "baseline_evasion": 0.4013131399191541,
+        "debiased_evasion": 0.5918727818126575,
+        "evasion_drop": -0.1905596418935033,
+        "model": "rf"
+      }
+    },
+    "adaptive": {
+      "3": {
+        "baseline_evasion": 0.5842557776408613,
+        "debiased_evasion": 0.6864590292941856,
+        "evasion_drop": -0.10220325165332426,
+        "model": "rf"
+      },
+      "4": {
+        "baseline_evasion": 0.6191644019130277,
+        "debiased_evasion": 0.7141673694660202,
+        "evasion_drop": -0.09500296755299246,
+        "model": "rf"
+      },
+      "5": {
+        "baseline_evasion": 0.6498294536424204,
+        "debiased_evasion": 0.7291233995569447,
+        "evasion_drop": -0.07929394591452439,
+        "model": "rf"
+      }
+    }
+  },
+  "n_models_trained": 18
+}

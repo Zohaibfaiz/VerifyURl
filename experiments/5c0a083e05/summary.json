@@ -1,0 +1,158 @@
+{
+  "run_id": "5c0a083e05",
+  "finished_at": "2026-12-23T07:31:07.341095+00:00",
+  "duration_seconds": 1009.7,
+  "config": {
+    "datasets": [
+      "phiusiil",
+      "urlphish",
+      "phishofe"
+    ],
+    "models": [
+      "logreg",
+      "rf",
+      "lgbm",
+      "xgb",
+      "mlp"
+    ],
+    "sample_size": 20000,
+    "test_cap": 60000,
+    "n_bootstrap": 200,
+    "attack_ks": [
+      3,
+      4,
+      5
+    ],
+    "attack_cap": 20000,
+    "include_weighting": true,
+    "fss_mode": "leave_target_out",
+    "run_shap": true,
+    "seed": 42,
+    "fss": {},
+    "debias": {},
+    "clean": {},
+    "model_params": {},
+    "use_cached_downloads": true
+  },
+  "datasets": {
+    "phiusiil": "PhiUSIIL",
+    "urlphish": "URL-Phish",
+    "phishofe": "PhishOFE"
+  },
+  "n_features": 38,
+  "fss": {
+    "n_features": 38,
+    "n_stable": 17,
+    "n_shortcut": 21,
+    "flag_counts": {
+      "shared_collection_artifact": 12,
+      "format_artifact_candidate": 4,
+      "domain_sensitive": 2,
+      "strength_shift": 16,
+      "low_fss": 12,
+      "direction_reversal": 1,
+      "no_signal": 6
+    },
+    "stable_features": [
+      "URLLength",
+      "URLEntropy",
+      "NoOfOtherSpecialCharsInURL",
+      "NoOfSubDomain",
+      "DegitRatioInURL",
+      "NoOfDegitsInURL",
+      "LetterRatioInURL",
+      "NoOfLettersInURL",
+      "NoOfDotsInURL",
+      "HostnameLength",
+      "NoOfHyphensInURL",
+      "HyphensInHost",
+      "HostEntropy",
+      "DigitsInHost",
+      "LongestTokenLength",
+      "DomainLength",
+      "SuspiciousKeywordCount"
+    ],
+    "shortcut_features": [
+      "HasWWW",
+      "PathLength",
+      "NoOfSlashesInURL",
+      "AvgPathSegmentLength",
+      "PathDepth",
+      "NoOfQMarkInURL",
+      "QueryLength",
+      "NoOfParams",
+      "NoOfEqualsInURL",
+      "NoOfUnderscoresInURL",
+      "TLDLength",
+      "NoOfAmpersandInURL",
+      "SpacialCharRatioInURL",
+      "IsCommonTLD",
+      "IsHTTPS",
+      "NoOfObfuscatedChar",
+      "ObfuscationRatio",
+      "IsDomainIP",
+      "HasPortInURL",
+      "HasPunycode",
+      "HasAtSymbol"
+    ]
+  },
+  "warnings": [
+    "Features constant in every dataset were excluded from modelling: ['HasExplicitScheme']",
+    "No reliable timestamps in any dataset: temporal stability and temporal evaluation are reported as unavailable (never simulated).",
+    "Final live models use stratum-balanced pooling (benign:phishing = 1:1 within bare-homepage and path-bearing URL strata): {'home': {'benign_available': 248161, 'phishing_available': 92622, 'per_class_used': 10000}, 'deep': {'benign_available': 23001, 'phishing_available': 63066, 'per_class_used': 10000}}"
+  ],
+  "temporal_available": false,
+  "headline": {
+    "in_distribution_accuracy_baseline": 0.9904058481085759,
+    "cross_dataset_accuracy_baseline": 0.7269944444444444,
+    "accuracy_drop": 0.2634114036641315,
+    "cross_dataset_accuracy_debiased": 0.8374044444444445,
+    "cross_dataset_f1_baseline": 0.6913418932636388,
+    "cross_dataset_f1_debiased": 0.7240824397702953,
+    "cross_dataset_auc_baseline": 0.8939523506906663,
+    "cross_dataset_auc_debiased": 0.9070825375108986
+  },
+  "attack_headline": {
+    "fixed": {
+      "3": {
+        "baseline_evasion": 0.33808661921531896,
+        "debiased_evasion": 0.4936743400448094,
+        "evasion_drop": -0.1555877208294905,
+        "model": "rf"
+      },
+      "4": {
+        "baseline_evasion": 0.33924696420392514,
+        "debiased_evasion": 0.525829021831515,
+        "evasion_drop": -0.18658205762758992,
+        "model": "rf"
+      },
+      "5": {
+        "baseline_evasion": 0.40379039173916526,
+        "debiased_evasion": 0.5673323437710721,
+        "evasion_drop": -0.16354195203190672,
+        "model": "rf"
+      }
+    },
+    "adaptive": {
+      "3": {
+        "baseline_evasion": 0.49591673900509536,
+        "debiased_evasion": 0.6164122865509646,
+        "evasion_drop": -0.12049554754586918,
+        "model": "rf"
+      },
+      "4": {
+        "baseline_evasion": 0.5308371952155807,
+        "debiased_evasion": 0.6992616730704655,
+        "evasion_drop": -0.1684244778548849,
+        "model": "rf"
+      },
+      "5": {
+        "baseline_evasion": 0.5396261452547786,
+        "debiased_evasion": 0.7436996154930543,
+        "evasion_drop": -0.20407347023827574,
+        "model": "rf"
+      }
+    }
+  },
+  "n_models_trained": 135
+}

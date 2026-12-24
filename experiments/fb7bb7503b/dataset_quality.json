@@ -1,0 +1,964 @@
+{
+  "datasets": {
+    "phiusiil": {
+      "key": "phiusiil",
+      "display": "PhiUSIIL",
+      "mapping": {
+        "url": "URL",
+        "label": "label",
+        "timestamp": null,
+        "phishing_value": 0
+      },
+      "raw_columns": [
+        "FILENAME",
+        "URL",
+        "URLLength",
+        "Domain",
+        "DomainLength",
+        "IsDomainIP",
+        "TLD",
+        "URLSimilarityIndex",
+        "CharContinuationRate",
+        "TLDLegitimateProb",
+        "URLCharProb",
+        "TLDLength",
+        "NoOfSubDomain",
+        "HasObfuscation",
+        "NoOfObfuscatedChar",
+        "ObfuscationRatio",
+        "NoOfLettersInURL",
+        "LetterRatioInURL",
+        "NoOfDegitsInURL",
+        "DegitRatioInURL",
+        "NoOfEqualsInURL",
+        "NoOfQMarkInURL",
+        "NoOfAmpersandInURL",
+        "NoOfOtherSpecialCharsInURL",
+        "SpacialCharRatioInURL",
+        "IsHTTPS",
+        "LineOfCode",
+        "LargestLineLength",
+        "HasTitle",
+        "Title",
+        "DomainTitleMatchScore",
+        "URLTitleMatchScore",
+        "HasFavicon",
+        "Robots",
+        "IsResponsive",
+        "NoOfURLRedirect",
+        "NoOfSelfRedirect",
+        "HasDescription",
+        "NoOfPopup",
+        "NoOfiFrame",
+        "HasExternalFormSubmit",
+        "HasSocialNet",
+        "HasSubmitButton",
+        "HasHiddenFields",
+        "HasPasswordField",
+        "Bank",
+        "Pay",
+        "Crypto",
+        "HasCopyrightInfo",
+        "NoOfImage",
+        "NoOfCSS",
+        "NoOfJS",
+        "NoOfSelfRef",
+        "NoOfEmptyRef",
+        "NoOfExternalRef",
+        "label"
+      ],
+      "native_numeric_columns": [
+        "URLLength",
+        "DomainLength",
+        "IsDomainIP",
+        "URLSimilarityIndex",
+        "CharContinuationRate",
+        "TLDLegitimateProb",
+        "URLCharProb",
+        "TLDLength",
+        "NoOfSubDomain",
+        "HasObfuscation",
+        "NoOfObfuscatedChar",
+        "ObfuscationRatio",
+        "NoOfLettersInURL",
+        "LetterRatioInURL",
+        "NoOfDegitsInURL",
+        "DegitRatioInURL",
+        "NoOfEqualsInURL",
+        "NoOfQMarkInURL",
+        "NoOfAmpersandInURL",
+        "NoOfOtherSpecialCharsInURL",
+        "SpacialCharRatioInURL",
+        "IsHTTPS",
+        "LineOfCode",
+        "LargestLineLength",
+        "HasTitle",
+        "DomainTitleMatchScore",
+        "URLTitleMatchScore",
+        "HasFavicon",
+        "Robots",
+        "IsResponsive",
+        "NoOfURLRedirect",
+        "NoOfSelfRedirect",
+        "HasDescription",
+        "NoOfPopup",
+        "NoOfiFrame",
+        "HasExternalFormSubmit",
+        "HasSocialNet",
+        "HasSubmitButton",
+        "HasHiddenFields",
+        "HasPasswordField",
+        "Bank",
+        "Pay",
+        "Crypto",
+        "HasCopyrightInfo",
+        "NoOfImage",
+        "NoOfCSS",
+        "NoOfJS",
+        "NoOfSelfRef",
+        "NoOfEmptyRef",
+        "NoOfExternalRef"
+      ],
+      "raw_quality": {
+        "stage": "raw",
+        "rows": 235795,
+        "phishing": 100945,
+        "benign": 134850,
+        "phishing_pct": 42.81,
+        "imbalance_ratio": 1.34,
+        "is_imbalanced": false,
+        "missing_url": 0,
+        "duplicate_urls": 4005,
+        "unique_urls": 231790,
+        "unique_domains": 173964,
+        "top_domains": [
+          {
+            "domain": "web.app",
+            "count": 5754,
+            "share_pct": 2.44
+          },
+          {
+            "domain": "firebaseapp.com",
+            "count": 5594,
+            "share_pct": 2.372
+          },
+          {
+            "domain": "repl.co",
+            "count": 3754,
+            "share_pct": 1.592
+          },
+          {
+            "domain": "weeblysite.com",
+            "count": 3097,
+            "share_pct": 1.313
+          },
+          {
+            "domain": "ipfs.io",
+            "count": 1559,
+            "share_pct": 0.661
+          },
+          {
+            "domain": "workers.dev",
+            "count": 1438,
+            "share_pct": 0.61
+          },
+          {
+            "domain": "square.site",
+            "count": 1199,
+            "share_pct": 0.508
+          },
+          {
+            "domain": "dweb.link",
+            "count": 975,
+            "share_pct": 0.413
+          },
+          {
+            "domain": "xsph.ru",
+            "count": 928,
+            "share_pct": 0.394
+          },
+          {
+            "domain": "pantheonsite.io",
+            "count": 900,
+            "share_pct": 0.382
+          }
+        ],
+        "overrepresented_domains": [
+          {
+            "domain": "web.app",
+            "count": 5754,
+            "share_pct": 2.44
+          },
+          {
+            "domain": "firebaseapp.com",
+            "count": 5594,
+            "share_pct": 2.372
+          },
+          {
+            "domain": "repl.co",
+            "count": 3754,
+            "share_pct": 1.592
+          },
+          {
+            "domain": "weeblysite.com",
+            "count": 3097,
+            "share_pct": 1.313
+          }
+        ],
+        "top10_domain_share_pct": 10.686
+      },
+      "cleaning_steps": {
+        "input_rows": 235795,
+        "dropped_missing": 0,
+        "dropped_conflicting_labels": 86,
+        "dropped_duplicates": 3962,
+        "output_rows": 231747,
+        "dropped_invalid_urls": 0,
+        "final_rows": 231747
+      },
+      "clean_quality": {
+        "stage": "clean",
+        "rows": 231747,
+        "phishing": 96940,
+        "benign": 134807,
+        "phishing_pct": 41.83,
+        "imbalance_ratio": 1.39,
+        "is_imbalanced": false,
+        "missing_url": 0,
+        "duplicate_urls": 0,
+        "unique_urls": 231747,
+        "unique_domains": 173923,
+        "top_domains": [
+          {
+            "domain": "web.app",
+            "count": 5605,
+            "share_pct": 2.419
+          },
+          {
+            "domain": "firebaseapp.com",
+            "count": 5446,
+            "share_pct": 2.35
+          },
+          {
+            "domain": "repl.co",
+            "count": 3582,
+            "share_pct": 1.546
+          },
+          {
+            "domain": "weeblysite.com",
+            "count": 2889,
+            "share_pct": 1.247
+          },
+          {
+            "domain": "ipfs.io",
+            "count": 1437,
+            "share_pct": 0.62
+          },
+          {
+            "domain": "workers.dev",
+            "count": 1344,
+            "share_pct": 0.58
+          },
+          {
+            "domain": "square.site",
+            "count": 1023,
+            "share_pct": 0.441
+          },
+          {
+            "domain": "xsph.ru",
+            "count": 928,
+            "share_pct": 0.4
+          },
+          {
+            "domain": "dweb.link",
+            "count": 863,
+            "share_pct": 0.372
+          },
+          {
+            "domain": "pantheonsite.io",
+            "count": 837,
+            "share_pct": 0.361
+          }
+        ],
+        "overrepresented_domains": [
+          {
+            "domain": "web.app",
+            "count": 5605,
+            "share_pct": 2.419
+          },
+          {
+            "domain": "firebaseapp.com",
+            "count": 5446,
+            "share_pct": 2.35
+          },
+          {
+            "domain": "repl.co",
+            "count": 3582,
+            "share_pct": 1.546
+          },
+          {
+            "domain": "weeblysite.com",
+            "count": 2889,
+            "share_pct": 1.247
+          }
+        ],
+        "top10_domain_share_pct": 10.336
+      },
+      "has_timestamp": false,
+      "label_note": "raw label inverted (raw 0 = phishing)",
+      "options": {
+        "drop_missing": true,
+        "drop_invalid_urls": true,
+        "drop_duplicates": true,
+        "drop_conflicting": true
+      },
+      "expected_rows": 235795
+    },
+    "urlphish": {
+      "key": "urlphish",
+      "display": "URL-Phish",
+      "mapping": {
+        "url": "url",
+        "label": "label",
+        "timestamp": null,
+        "phishing_value": 1
+      },
+      "raw_columns": [
+        "url",
+        "url_len",
+        "dom",
+        "dom_len",
+        "is_ip",
+        "tld",
+        "tld_len",
+        "subdom_cnt",
+        "letter_cnt",
+        "digit_cnt",
+        "special_cnt",
+        "eq_cnt",
+        "qm_cnt",
+        "amp_cnt",
+        "dot_cnt",
+        "dash_cnt",
+        "under_cnt",
+        "letter_ratio",
+        "digit_ratio",
+        "spec_ratio",
+        "is_https",
+        "slash_cnt",
+        "entropy",
+        "path_len",
+        "query_len",
+        "label"
+      ],
+      "native_numeric_columns": [
+        "url_len",
+        "dom_len",
+        "is_ip",
+        "tld_len",
+        "subdom_cnt",
+        "letter_cnt",
+        "digit_cnt",
+        "special_cnt",
+        "eq_cnt",
+        "qm_cnt",
+        "amp_cnt",
+        "dot_cnt",
+        "dash_cnt",
+        "under_cnt",
+        "letter_ratio",
+        "digit_ratio",
+        "spec_ratio",
+        "is_https",
+        "slash_cnt",
+        "entropy",
+        "path_len",
+        "query_len"
+      ],
+      "raw_quality": {
+        "stage": "raw",
+        "rows": 116600,
+        "phishing": 16600,
+        "benign": 100000,
+        "phishing_pct": 14.24,
+        "imbalance_ratio": 6.02,
+        "is_imbalanced": true,
+        "missing_url": 0,
+        "duplicate_urls": 2317,
+        "unique_urls": 114283,
+        "unique_domains": 88941,
+        "top_domains": [
+          {
+            "domain": "weebly.com",
+            "count": 2465,
+            "share_pct": 2.114
+          },
+          {
+            "domain": "google.com",
+            "count": 1450,
+            "share_pct": 1.244
+          },
+          {
+            "domain": "pages.dev",
+            "count": 1050,
+            "share_pct": 0.901
+          },
+          {
+            "domain": "nhs.uk",
+            "count": 978,
+            "share_pct": 0.839
+          },
+          {
+            "domain": "bit.ly",
+            "count": 763,
+            "share_pct": 0.654
+          },
+          {
+            "domain": "hsforms.com",
+            "count": 358,
+            "share_pct": 0.307
+          },
+          {
+            "domain": "qrco.de",
+            "count": 329,
+            "share_pct": 0.282
+          },
+          {
+            "domain": "r2.dev",
+            "count": 240,
+            "share_pct": 0.206
+          },
+          {
+            "domain": "ed.jp",
+            "count": 231,
+            "share_pct": 0.198
+          },
+          {
+            "domain": "va.gov",
+            "count": 222,
+            "share_pct": 0.19
+          }
+        ],
+        "overrepresented_domains": [
+          {
+            "domain": "weebly.com",
+            "count": 2465,
+            "share_pct": 2.114
+          },
+          {
+            "domain": "google.com",
+            "count": 1450,
+            "share_pct": 1.244
+          }
+        ],
+        "top10_domain_share_pct": 6.935
+      },
+      "cleaning_steps": {
+        "input_rows": 116600,
+        "dropped_missing": 0,
+        "dropped_conflicting_labels": 0,
+        "dropped_duplicates": 2317,
+        "output_rows": 114283,
+        "dropped_invalid_urls": 0,
+        "final_rows": 114283
+      },
+      "clean_quality": {
+        "stage": "clean",
+        "rows": 114283,
+        "phishing": 16209,
+        "benign": 98074,
+        "phishing_pct": 14.18,
+        "imbalance_ratio": 6.05,
+        "is_imbalanced": true,
+        "missing_url": 0,
+        "duplicate_urls": 0,
+        "unique_urls": 114283,
+        "unique_domains": 88941,
+        "top_domains": [
+          {
+            "domain": "weebly.com",
+            "count": 2453,
+            "share_pct": 2.146
+          },
+          {
+            "domain": "google.com",
+            "count": 1447,
+            "share_pct": 1.266
+          },
+          {
+            "domain": "pages.dev",
+            "count": 1035,
+            "share_pct": 0.906
+          },
+          {
+            "domain": "nhs.uk",
+            "count": 956,
+            "share_pct": 0.837
+          },
+          {
+            "domain": "bit.ly",
+            "count": 763,
+            "share_pct": 0.668
+          },
+          {
+            "domain": "hsforms.com",
+            "count": 356,
+            "share_pct": 0.312
+          },
+          {
+            "domain": "qrco.de",
+            "count": 329,
+            "share_pct": 0.288
+          },
+          {
+            "domain": "r2.dev",
+            "count": 240,
+            "share_pct": 0.21
+          },
+          {
+            "domain": "ed.jp",
+            "count": 231,
+            "share_pct": 0.202
+          },
+          {
+            "domain": "va.gov",
+            "count": 215,
+            "share_pct": 0.188
+          }
+        ],
+        "overrepresented_domains": [
+          {
+            "domain": "weebly.com",
+            "count": 2453,
+            "share_pct": 2.146
+          },
+          {
+            "domain": "google.com",
+            "count": 1447,
+            "share_pct": 1.266
+          }
+        ],
+        "top10_domain_share_pct": 7.022
+      },
+      "has_timestamp": false,
+      "label_note": "raw label used as-is (1 = phishing)",
+      "options": {
+        "drop_missing": true,
+        "drop_invalid_urls": true,
+        "drop_duplicates": true,
+        "drop_conflicting": true
+      },
+      "expected_rows": 116600
+    },
+    "phishofe": {
+      "key": "phishofe",
+      "display": "PhishOFE",
+      "mapping": {
+        "url": "URL",
+        "label": "label",
+        "timestamp": null,
+        "phishing_value": 1
+      },
+      "raw_columns": [
+        "URL",
+        "IsHTTPS",
+        "IsDomainIP",
+        "TLD",
+        "URLLength",
+        "NoOfSubDomain",
+        "NoOfDots",
+        "NoOfObfuscatedChar",
+        "NoOfEqual",
+        "NoOfQmark",
+        "NoOfAmp",
+        "NoOfDigits",
+        "LineLength",
+        "HasTitle",
+        "HasMeta",
+        "HasFavicon",
+        "HasExternalFormSubmit",
+        "HasCopyright",
+        "HasSocialNetworking",
+        "HasPasswordField",
+        "HasSubmitButton",
+        "HasKeywordBank",
+        "HasKeywordPay",
+        "HasKeywordCrypto",
+        "NoOfPopup",
+        "NoOfiFrame",
+        "NoOfImage",
+        "NoOfJS",
+        "NoOfCSS",
+        "NoOfURLRedirect",
+        "NoOfHyperlink",
+        "label"
+      ],
+      "native_numeric_columns": [
+        "IsHTTPS",
+        "IsDomainIP",
+        "URLLength",
+        "NoOfSubDomain",
+        "NoOfDots",
+        "NoOfObfuscatedChar",
+        "NoOfEqual",
+        "NoOfQmark",
+        "NoOfAmp",
+        "NoOfDigits",
+        "LineLength",
+        "HasTitle",
+        "HasMeta",
+        "HasFavicon",
+        "HasExternalFormSubmit",
+        "HasCopyright",
+        "HasSocialNetworking",
+        "HasPasswordField",
+        "HasSubmitButton",
+        "HasKeywordBank",
+        "HasKeywordPay",
+        "HasKeywordCrypto",
+        "NoOfPopup",
+        "NoOfiFrame",
+        "NoOfImage",
+        "NoOfJS",
+        "NoOfCSS",
+        "NoOfURLRedirect",
+        "NoOfHyperlink"
+      ],
+      "raw_quality": {
+        "stage": "raw",
+        "rows": 101063,
+        "phishing": 49491,
+        "benign": 51572,
+        "phishing_pct": 48.97,
+        "imbalance_ratio": 1.04,
+        "is_imbalanced": false,
+        "missing_url": 0,
+        "duplicate_urls": 946,
+        "unique_urls": 100117,
+        "unique_domains": 55167,
+        "top_domains": [
+          {
+            "domain": "google.com",
+            "count": 6818,
+            "share_pct": 6.746
+          },
+          {
+            "domain": "weebly.com",
+            "count": 3063,
+            "share_pct": 3.031
+          },
+          {
+            "domain": "r2.dev",
+            "count": 2729,
+            "share_pct": 2.7
+          },
+          {
+            "domain": "bit.ly",
+            "count": 2648,
+            "share_pct": 2.62
+          },
+          {
+            "domain": "qrco.de",
+            "count": 2418,
+            "share_pct": 2.393
+          },
+          {
+            "domain": "weeblysite.com",
+            "count": 2405,
+            "share_pct": 2.38
+          },
+          {
+            "domain": "web.app",
+            "count": 2229,
+            "share_pct": 2.206
+          },
+          {
+            "domain": "firebaseapp.com",
+            "count": 2206,
+            "share_pct": 2.183
+          },
+          {
+            "domain": "webflow.io",
+            "count": 2168,
+            "share_pct": 2.145
+          },
+          {
+            "domain": "q-r.to",
+            "count": 1910,
+            "share_pct": 1.89
+          }
+        ],
+        "overrepresented_domains": [
+          {
+            "domain": "google.com",
+            "count": 6818,
+            "share_pct": 6.746
+          },
+          {
+            "domain": "weebly.com",
+            "count": 3063,
+            "share_pct": 3.031
+          },
+          {
+            "domain": "r2.dev",
+            "count": 2729,
+            "share_pct": 2.7
+          },
+          {
+            "domain": "bit.ly",
+            "count": 2648,
+            "share_pct": 2.62
+          },
+          {
+            "domain": "qrco.de",
+            "count": 2418,
+            "share_pct": 2.393
+          },
+          {
+            "domain": "weeblysite.com",
+            "count": 2405,
+            "share_pct": 2.38
+          },
+          {
+            "domain": "web.app",
+            "count": 2229,
+            "share_pct": 2.206
+          },
+          {
+            "domain": "firebaseapp.com",
+            "count": 2206,
+            "share_pct": 2.183
+          },
+          {
+            "domain": "webflow.io",
+            "count": 2168,
+            "share_pct": 2.145
+          },
+          {
+            "domain": "q-r.to",
+            "count": 1910,
+            "share_pct": 1.89
+          },
+          {
+            "domain": "ead.me",
+            "count": 1890,
+            "share_pct": 1.87
+          },
+          {
+            "domain": "tinyurl.com",
+            "count": 1514,
+            "share_pct": 1.498
+          },
+          {
+            "domain": "t.co",
+            "count": 1164,
+            "share_pct": 1.152
+          },
+          {
+            "domain": "adobe.com",
+            "count": 1084,
+            "share_pct": 1.073
+          },
+          {
+            "domain": "wixsite.com",
+            "count": 1012,
+            "share_pct": 1.001
+          }
+        ],
+        "top10_domain_share_pct": 28.293
+      },
+      "cleaning_steps": {
+        "input_rows": 101063,
+        "dropped_missing": 0,
+        "dropped_conflicting_labels": 6,
+        "dropped_duplicates": 943,
+        "output_rows": 100114,
+        "dropped_invalid_urls": 2,
+        "final_rows": 100112
+      },
+      "clean_quality": {
+        "stage": "clean",
+        "rows": 100112,
+        "phishing": 48543,
+        "benign": 51569,
+        "phishing_pct": 48.49,
+        "imbalance_ratio": 1.06,
+        "is_imbalanced": false,
+        "missing_url": 0,
+        "duplicate_urls": 0,
+        "unique_urls": 100112,
+        "unique_domains": 55164,
+        "top_domains": [
+          {
+            "domain": "google.com",
+            "count": 6801,
+            "share_pct": 6.793
+          },
+          {
+            "domain": "weebly.com",
+            "count": 3044,
+            "share_pct": 3.041
+          },
+          {
+            "domain": "r2.dev",
+            "count": 2706,
+            "share_pct": 2.703
+          },
+          {
+            "domain": "bit.ly",
+            "count": 2646,
+            "share_pct": 2.643
+          },
+          {
+            "domain": "qrco.de",
+            "count": 2414,
+            "share_pct": 2.411
+          },
+          {
+            "domain": "weeblysite.com",
+            "count": 2393,
+            "share_pct": 2.39
+          },
+          {
+            "domain": "web.app",
+            "count": 2208,
+            "share_pct": 2.206
+          },
+          {
+            "domain": "firebaseapp.com",
+            "count": 2194,
+            "share_pct": 2.192
+          },
+          {
+            "domain": "webflow.io",
+            "count": 2131,
+            "share_pct": 2.129
+          },
+          {
+            "domain": "q-r.to",
+            "count": 1908,
+            "share_pct": 1.906
+          }
+        ],
+        "overrepresented_domains": [
+          {
+            "domain": "google.com",
+            "count": 6801,
+            "share_pct": 6.793
+          },
+          {
+            "domain": "weebly.com",
+            "count": 3044,
+            "share_pct": 3.041
+          },
+          {
+            "domain": "r2.dev",
+            "count": 2706,
+            "share_pct": 2.703
+          },
+          {
+            "domain": "bit.ly",
+            "count": 2646,
+            "share_pct": 2.643
+          },
+          {
+            "domain": "qrco.de",
+            "count": 2414,
+            "share_pct": 2.411
+          },
+          {
+            "domain": "weeblysite.com",
+            "count": 2393,
+            "share_pct": 2.39
+          },
+          {
+            "domain": "web.app",
+            "count": 2208,
+            "share_pct": 2.206
+          },
+          {
+            "domain": "firebaseapp.com",
+            "count": 2194,
+            "share_pct": 2.192
+          },
+          {
+            "domain": "webflow.io",
+            "count": 2131,
+            "share_pct": 2.129
+          },
+          {
+            "domain": "q-r.to",
+            "count": 1908,
+            "share_pct": 1.906
+          },
+          {
+            "domain": "ead.me",
+            "count": 1890,
+            "share_pct": 1.888
+          },
+          {
+            "domain": "tinyurl.com",
+            "count": 1453,
+            "share_pct": 1.451
+          },
+          {
+            "domain": "t.co",
+            "count": 1164,
+            "share_pct": 1.163
+          },
+          {
+            "domain": "adobe.com",
+            "count": 1084,
+            "share_pct": 1.083
+          }
+        ],
+        "top10_domain_share_pct": 28.413
+      },
+      "has_timestamp": false,
+      "label_note": "raw label used as-is (1 = phishing)",
+      "options": {
+        "drop_missing": true,
+        "drop_invalid_urls": true,
+        "drop_duplicates": true,
+        "drop_conflicting": true
+      },
+      "expected_rows": 101063
+    }
+  },
+  "overlaps": [
+    {
+      "a": "phiusiil",
+      "b": "urlphish",
+      "shared_urls": 5345,
+      "label_agree": 5336,
+      "label_conflict": 9,
+      "pct_of_a": 2.31,
+      "pct_of_b": 4.68
+    },
+    {
+      "a": "phiusiil",
+      "b": "phishofe",
+      "shared_urls": 10060,
+      "label_agree": 10001,
+      "label_conflict": 59,
+      "pct_of_a": 4.34,
+      "pct_of_b": 10.05
+    },
+    {
+      "a": "urlphish",
+      "b": "phishofe",
+      "shared_urls": 4549,
+      "label_agree": 4547,
+      "label_conflict": 2,
+      "pct_of_a": 3.98,
+      "pct_of_b": 4.54
+    }
+  ],
+  "feature_source": "url_extracted (identical extractor for every dataset)",
+  "n_features": 39,
+  "native_common_numeric_columns": [],
+  "native_note": "Only 0 numeric columns share a name across the raw files, so features are re-extracted from the URL strings with one extractor.",
+  "constant_features_excluded": [
+    "HasExplicitScheme"
+  ]
+}

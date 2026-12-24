@@ -1,0 +1,10 @@
+{
+  "available": false,
+  "reason": "None of the datasets contains a reliable collection timestamp column. Temporal stability and temporal evaluation are therefore NOT computed (no dates are invented).",
+  "datasets_checked": {
+    "phiusiil": "PhiUSIIL",
+    "urlphish": "URL-Phish",
+    "phishofe": "PhishOFE"
+  },
+  "rows": []
+}

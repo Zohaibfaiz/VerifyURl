@@ -1,0 +1,39 @@
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment secrets
+.env
+
+# Frontend dependencies & build output
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Large auto-downloaded datasets & cached feature matrices
+# (Re-downloaded automatically from direct URLs when running the pipeline)
+datasets/raw/
+datasets/processed/
+datasets/features/
+
+# Large trained model binaries (>100 MB exceeds GitHub file size limit)
+# (Regenerated via: python backend/run_pipeline_cli.py or Researcher Studio UI)
+trained_models/*.joblib
+trained_models/*.pkl
+
+# Local SQLite database & temporary logs
+experiments/*.sqlite3
+experiments/*.db
+*.log
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
