@@ -1,7 +1,86 @@
 # VerifyURL — De-Biased Phishing URL Checker
 
 **Full Title:** VerifyURL: Feature-Stability-Aware Cross-Dataset Evaluation of URL-Based Phishing Classifiers  
-**Authors:** M. Zohaib (FA23-BSE-048) & Abdul Rehman (FA23-BSE-021)
+**Authors:** M. Zohaib (FA23-BSE-048) 
+# 📸 Project Screenshots – VerifyURL
+
+## 1. User Profile & Authentication
+The user profile section provides an overview of user information and account-related functionality.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a05e7ff4-815e-4683-8d29-fdef53e8a88c" width="90%" alt="User Profile"/>
+  <br/>
+  <img src="https://github.com/user-attachments/assets/47041f2a-3e4b-4b3a-8e1e-cb2d3db8f7a7" width="90%" alt="User Profile Interface"/>
+</p>
+
+## 2. How VerifyURL Works
+A visual overview of the VerifyURL phishing detection workflow.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0a3f78cd-913d-4350-a3dd-79c9c02cd744" width="90%" alt="How VerifyURL Works"/>
+</p>
+
+## 3. Admin Portal
+The admin portal provides access to administrative functionality and system management.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/33d72642-3ab2-4baa-b700-e37d43018ddb" width="65%" alt="Admin Portal"/>
+</p>
+
+## 4. Main Dashboard
+The dashboard presents an overview of phishing detection results, model performance, and system analytics.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/45d4e6a7-f804-4bd2-b2a6-625cf521aaba" width="95%" alt="VerifyURL Dashboard"/>
+</p>
+
+## 5. Model Evaluation – Confusion Matrices
+Confusion matrices provide a visual representation of classification performance across different machine learning models.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/cc49b04f-71c2-4a3c-b951-7e2245ed1dca" width="95%" alt="Model Confusion Matrices"/>
+</p>
+
+## 6. Baseline vs. De-Biased Evasion Rate
+A comparison of baseline and de-biased models to evaluate their robustness against adversarial feature manipulation.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2a4941b5-863c-402a-9aef-4a5a549439c0" width="95%" alt="Baseline vs Debiased Evasion Rate"/>
+</p>
+
+## 7. Live URL Predictor & SHAP Explainability
+The live URL prediction interface allows users to analyze URLs using different machine learning models and understand predictions through SHAP-based explainability.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/cb5a2bb9-f32e-4628-aef9-148c58e68726" width="95%" alt="Live URL Predictor and SHAP Explainability"/>
+</p>
+
+## 8. Reports, Experiment History & About VerifyURL
+This section provides access to generated reports, experiment history, and project information.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/348cf082-5959-477a-b7bf-4d6e20135306" width="95%" alt="Reports and Experiment History"/>
+</p>
+
+## 9. Custom Model Training Lab
+The Custom Model Training Lab provides an interface for experimenting with custom machine learning model configurations.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e7a27457-78f1-4d82-a6fb-97f0d063efba" width="75%" alt="Custom Model Training Lab"/>
+</p>
+
+---
+
+<p align="center">
+  <b>VerifyURL – De-Biased Phishing Detection</b><br/>
+  Making phishing detection more robust, explainable, and reliable.
+</p>
+
+
+
+
+
+
 
 ### Two-Portal Architecture (User Portal + Researcher/Admin Studio)
 - **Public User Portal (`/` and `/insights`):** Clean, read-only URL Phishing Scanner with plain-English TreeSHAP explanations and executive research highlights. No internal ML knobs, training buttons, or destructive actions are exposed.
